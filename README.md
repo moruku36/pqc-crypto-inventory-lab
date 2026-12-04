@@ -46,4 +46,6 @@ The scanner reads only an explicitly chosen directory, with file and count limit
 
 An independent [offline ML-KEM-768 microbenchmark](experiments/mlkem/README.md) records a small local measurement using Go's standard library. It does not change the scanner or establish application or TLS performance.
 
+[Home lab PQC rollout and verification (Japanese)](docs/home-lab-pqc-2026-12-05.ja.md) documents an observed hybrid SSH exchange, Tailscale update and reachability evidence, and isolated TLS 1.3 tests. It is a separate operational record, not a scanner feature.
+
 NIST's finalized standards are [FIPS 203 (ML-KEM)](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204 (ML-DSA)](https://csrc.nist.gov/pubs/fips/204/final), and [FIPS 205 (SLH-DSA)](https://csrc.nist.gov/pubs/fips/205/final). The scanner recognizes selected names; it does not implement or validate those algorithms. See [security policy](SECURITY.md) and [contributing guide](CONTRIBUTING.md).
