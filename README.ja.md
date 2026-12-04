@@ -44,4 +44,6 @@ pqc-scan report ./samples/project --output reports/first-review.md
 
 [実装状況と今後の計画](docs/roadmap.md)で、実装済み・今回の変更・判断待ちを分けています。[オフライン確認演習](docs/offline-review-exercise.md)と[性能証拠台帳](docs/performance-evidence.md)は合成・不明の値を用い、実環境の測定結果ではありません。[PQC discovery](docs/pqc-discovery-governance.ja.md)、[CAMM](docs/camm-practical-evaluation.ja.md)、[Google の PQC Notebook](docs/gemini-pqc-notebook-readiness.ja.md)などの研究ノートは[出典索引](docs/references.md)から読めます。過去の各 Phase と検証記録は[実装サマリー](IMPLEMENTATION_SUMMARY.md)に残しています。
 
+[自宅ラボの耐量子鍵交換：適用と検証の記録](docs/home-lab-pqc-2026-12-05.ja.md)に、SSH の鍵交換の実測、Tailscale の更新と疎通、TLS 1.3 の隔離試験をまとめています。スキャナーとは別の作業記録です。
+
 NIST の確定した規格は [FIPS 203（ML-KEM）](https://csrc.nist.gov/pubs/fips/203/final)、[FIPS 204（ML-DSA）](https://csrc.nist.gov/pubs/fips/204/final)、[FIPS 205（SLH-DSA）](https://csrc.nist.gov/pubs/fips/205/final)です。本ツールは一部の名称を認識するだけで、これらの暗号方式の実装・検証はしません。[セキュリティ方針](SECURITY.md)と[貢献ガイド](CONTRIBUTING.md)も参照してください。
